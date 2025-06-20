@@ -36,4 +36,4 @@ Example; (the last number is unused currently)
 
 
 # config.yml
-todo
+Default config; https://github.com/Project-Crystalized/knockoff-game/blob/main/src/main/resources/config.yml
