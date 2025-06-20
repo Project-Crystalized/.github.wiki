@@ -2,7 +2,28 @@
 Crystal Blitz is a team gamemode where you must defend your Nexus from being destroyed, Last team/person standing wins
 
 # How to make a Crystal Blitz map
+Note the following: <br>
+White Glazed Terracotta;
+- Facing East is Blue Team's Nexus
+- Facing North is Cyan Team's Nexus
+- Facing South is Green Team's Nexus
 
+Light Gray Glazed Terracotta;
+- Facing East is Lime Team's Nexus
+- Facing North is Maganeta Team's Nexus
+
+Gray Glazed Terracotta;
+- Facing North is Red Team's Nexus
+- Facing West is Yellow Team's Nexus
+- Facing South is White Team's Nexus
+
+The other nexus block varients (Orange, Peach, Purple and Lemon) aren't included in Crystal Blitz and are used in Knockoff only, you shouldn't include these blocks other than for Nexuses anyways.
+
+Black Glazed Terracotta;
+- Facing East is a Weak shard block, Dead Brain Coral Fan is the node that will take seconds to regenerate.
+- Facing North is a Strong shard block, Amethyst Cluster is the node that will take seconds to regenerate.
+
+Other than that, Making a Crystal Blitz map should be straight forward now that you have these in mind.
 
 # map_config.yml
 `"version": 1` - Keep this 1 <br>
