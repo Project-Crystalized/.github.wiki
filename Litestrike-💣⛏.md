@@ -4,12 +4,19 @@ Litestrike is a Team v Team Gamemode, Placers must plant a bomb to a bombsite an
 Source code is available here > https://github.com/Project-Crystalized/litestrike-game
 
 # How to make a Litestrike map
-todo
+Its best to build in Java Edition on a superflat world ideally (so that no vanilla terrian can generate when in spectator) <br>
+Terracotta is the block Placers can place the bomb on, they can place the bomb sideways and upside down, be careful you dont accidentally make another bombsite that isn't intended <br>
+
+For placing the border, Place a block that you dont use under the floor (for example, cherry planks), and specify that block in the map config. The border block will generate ontop of all cherry planks (or whatever block you set) <br>
+
+Standered map has 2 bombsites (A and B) <br>
+Usually the Breakers can reach bombsites faster than Placers can, its recommended to put the Breakers spawn near both bombsites <br>
+
 
 # map_config.json
 The Map config is a JSON file in the `world` folder (you need to make this yourself, Litestrike doesn't generate it), Below is the following options you can change
 
-`"version"` - Keep this at `3`.
+`"version": 3` - Keep this at `3`.
 
 `"placer_spawn": [x, y, z],` - Placer Spawn coordinates <br>
 `"breaker_spawn": [x, y, z]` - Breaker Spawn coordinates<br>
