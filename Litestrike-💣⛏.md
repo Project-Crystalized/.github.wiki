@@ -3,6 +3,9 @@ Litestrike is a Team v Team Gamemode, Placers must plant a bomb to a bombsite an
 
 Source code is available here > https://github.com/Project-Crystalized/litestrike-game
 
+# How to make a Litestrike map
+todo
+
 # map_config.json
 The Map config is a JSON file in the `world` folder (you need to make this yourself, Litestrike doesn't generate it), Below is the following options you can change
 
