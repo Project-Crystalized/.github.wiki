@@ -33,3 +33,6 @@ The Map config is a JSON file in the `world` folder (you need to make this yours
 - `"levi_pad_block": "string"` - What block will be used for levitation pads, must be a valid minecraft block. <br>
 - `"jump_pad-block": "string"` - What block will be used for jump pads, must be a valid minecraft block. <br>
 - `"big_door": {}` - (unfinished) configuration for a big door
+
+# config.yml
+[Here](https://github.com/Project-Crystalized/litestrike-game/blob/master/src/main/resources/config.yml) is a copy of the default config file that generates after starting the plugin for the first time. The comments on the file should explain the options well enough.
