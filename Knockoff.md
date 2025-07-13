@@ -19,6 +19,9 @@ For the Queue Spawn, its recommended to built that either above or next to the s
 
 
 # map_config.json
+
+**[!] This is soon subject to change!**
+
 The map config is a JSON file in the world folder (you need to make this yourself, Knockoff doesn't generate it), Below is the following options you can change
 
 `"map_name": ""` - Map name shown on the Queue Spawn's scoreboard <br>
