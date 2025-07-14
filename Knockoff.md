@@ -20,21 +20,38 @@ For the Queue Spawn, its recommended to built that either above or next to the s
 
 # map_config.json
 
-**[!] This is soon subject to change!**
-
 The map config is a JSON file in the world folder (you need to make this yourself, Knockoff doesn't generate it), Below is the following options you can change
 
-`"map_name": ""` - Map name shown on the Queue Spawn's scoreboard <br>
+`"map_name": ""` - Map name shown on the Queue Spawn's scoreboard, This supports the [MiniMessage](https://webui.advntr.dev/) format as well as Strings <br>
 `"game": "Knockoff"` - Keep this Knockoff, setting this to anything else will crash the plugin. <br>
+`"version": 2` - Keep this 2 for the same reason as above <br>
 
-`"que_spawn": [x, y, z]` - Queue Spawn (yes queue is spelled wrong) <br>
-`"sections: []"` - Section Data, This is an array that is in the following order; `From X, From Y, From Z, To X, To Y, To Z, "section_border_block", 0` <br>
-Example; (the last number is unused currently)
+`"spawn": [x, y, z]` - Queue Spawn (yes queue is spelled wrong) <br>
+`"sections_data: []"` - Section Data, This is an Array, meaning you can have multiple pieces of Data here. <br>
+- `"from": [x, y, z]` - From Coords <br>
+- `"to": [x, y, z]` - To Coords <br>
+- `"remove_block": "string"` - What block to remove from the section, this should be the block bordering your section. Must be a valid Minecraft block <br>
+- `"spawn_offset": 0` - Spawn offset <br>
+- `"respawn_offset": 0` - Respawn platform offset <br>
+
+Section Data example;
 ```
-"sections":[
-        -18, 19, 34, 46, -6, -29, "waxed_copper_block", 0,
-        -18, 19, -31, 32, -6, -82, "waxed_copper_block", 0
-    ]
+"section_data": [
+		{
+			"from": [2, 20, 2],
+			"to": [-42, 0, -58],
+			"remove_block":"waxed_copper_block",
+			"spawn_offset": 0,
+			"respawn_offset": 0
+		},
+		{
+			"from": [-45, 20, 2],
+			"to": [-93, 0, -44],
+			"remove_block":"waxed_copper_block",
+			"spawn_offset": 0,
+			"respawn_offset": 0
+		}
+]
 ```
 
 
