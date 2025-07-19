@@ -22,7 +22,7 @@ For the Queue Spawn, its recommended to built that either above or next to the s
 
 The map config is a JSON file in the world folder (you need to make this yourself, Knockoff doesn't generate it), Below is the following options you can change
 
-`"map_name": ""` - Map name shown on the Queue Spawn's scoreboard, This supports the [MiniMessage](https://webui.advntr.dev/) format as well as Strings <br>
+`"name": ""` - Map name shown on the Queue Spawn's scoreboard, This supports the [MiniMessage](https://webui.advntr.dev/) format as well as Strings <br>
 `"game": "Knockoff"` - Keep this Knockoff, setting this to anything else will crash the plugin. <br>
 `"version": 2` - Keep this 2 for the same reason as above <br>
 
