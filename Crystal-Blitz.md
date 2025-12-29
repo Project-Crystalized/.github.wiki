@@ -25,7 +25,7 @@ Black Glazed Terracotta;
 
 Other than that, Making a Crystal Blitz map should be straight forward now that you have these in mind.
 
-# map_config.yml
+# map_config.json
 `"version": 1` - Keep this 1 <br>
 `"map_name": ""` - Name of the map, visible in the Queue Spawn's scoreboard <br>
 `"game": "crystalblitz"` - Keep this crystalblitz, otherwise the plugin will crash <br>
