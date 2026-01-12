@@ -26,14 +26,23 @@ The map config is a JSON file in the world folder (you need to make this yoursel
 `"game": "Knockoff"` - Keep this Knockoff, setting this to anything else will crash the plugin. <br>
 `"version": 2` - Keep this 2 for the same reason as above <br>
 
-`"spawn": [x, y, z]` - Queue Spawn (yes queue is spelled wrong) <br>
-`"sections_data: []"` - Section Data, This is an Array, meaning you can have multiple pieces of Data here. <br>
+`"spawn": [x, y, z]` - Queue Spawn<br>
+`"sections_data: []"` - Section Data, This is an Array, meaning you can have multiple pieces of Data here: <br>
 - `"from": [x, y, z]` - From Coords <br>
 - `"to": [x, y, z]` - To Coords <br>
 - `"remove_block": "string"` - What block to remove from the section, this should be the block bordering your section. Must be a valid Minecraft block <br>
 - `"spawn_offset": 0` - Spawn offset <br>
 - `"respawn_offset": 0` - Respawn platform offset <br>
+<br>
 
+`"extras": {}` - Extra features you can enable: <br>
+- `"podium": {}` - Podium configuration (not required), At the end of the game, players will get teleported to these locations if enabled <br>
+  - `"podiumTP": [x, y, z, pitch, yaw]` - Main location for the podium <br>
+  - `"podium1st": [x, y, z, pitch, yaw]` - 1st place teleport location <br>
+  - `"podium2nd": [x, y, z, pitch, yaw]` - 2nd place teleport location <br>
+  - `"podium3rd": [x, y, z, pitch, yaw]` - 3rd place teleport location <br>
+
+<br>
 Section Data example;
 ```
 "section_data": [
