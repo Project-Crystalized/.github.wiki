@@ -26,7 +26,7 @@ Black Glazed Terracotta;
 Other than that, Making a Crystal Blitz map should be straight forward now that you have these in mind.
 
 # map_config.json
-`"version": 1` - Keep this 1 <br>
+`"version": 2` - Keep this 2 <br>
 `"map_name": ""` - Name of the map, visible in the Queue Spawn's scoreboard <br>
 `"game": "crystalblitz"` - Keep this crystalblitz, otherwise the plugin will crash <br>
 
@@ -36,6 +36,13 @@ Other than that, Making a Crystal Blitz map should be straight forward now that 
 `"build_limit_y_coord": 0` - Players cant build above this Y coord <br>
 `"border_mid": [x, z]` - The middle of the border that will close in, this will eventually be the single block that the border closes on late game <br>
 `"border_size": 0` - Size of the border (from the middle of map to the edge, multiplied by 2) <br>
+
+`"teams: {}"` - Team info
+ - `"blue": {}` - team name (valid ones are `blue`, `cyan`, `green`, `lime`, `magenta`, `red`, `yellow`, `white`). You'll need to specify this and values below inside this for every team
+   - `"nexus": [x, y, z]` - The Team's Nexus (bottom block) <br>
+   - `"shop": [x, y, z]` - The Team's Shop Location <br>
+   - `"spawn": [x, y, z]` - The Team's spawn <br>
+   - `"staleshard": [x, y, z]` - The Team's Stale Shard Location (center/main block) <br>
 
 `"blue_nexus": [x, y, z]` - Blue Team's Nexus (bottom block) <br>
 `"blue_shop": [x, y, z]` - Blue Team's Villager shop <br>
