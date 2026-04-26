@@ -38,7 +38,7 @@ Other than that, Making a Crystal Blitz map should be straight forward now that 
 `"border_size": 0` - Size of the border (from the middle of map to the edge, multiplied by 2) <br>
 
 `"teams: {}"` - Team info
- - `"blue": {}` - team name (valid ones are `blue`, `cyan`, `green`, `lime`, `magenta`, `red`, `yellow`, `white`). You'll need to specify this and values below inside this for every team
+ - `"blue": {}` - team name (valid ones for the value name are `blue`, `cyan`, `green`, `lime`, `magenta`, `red`, `yellow`, `white`). You'll need to specify this and values below inside this for every team
    - `"nexus": [x, y, z]` - The Team's Nexus (bottom block) <br>
    - `"shop": [x, y, z]` - The Team's Shop Location <br>
    - `"spawn": [x, y, z]` - The Team's spawn <br>
