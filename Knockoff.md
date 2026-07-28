@@ -27,7 +27,7 @@ The map config is a JSON file in the world folder (you need to make this yoursel
 `"version": 2` - Keep this 2 for the same reason as above <br>
 
 `"spawn": [x, y, z]` - Queue Spawn<br>
-`"sections_data: []"` - Section Data, This is an Array, meaning you can have multiple pieces of Data here: <br>
+`"section_data: []"` - Section Data, This is an Array, meaning you can have multiple pieces of Data here: <br>
 - `"from": [x, y, z]` - From Coords <br>
 - `"to": [x, y, z]` - To Coords <br>
 - `"remove_block": "string"` - What block to remove from the section, this should be the block bordering your section. Must be a valid Minecraft block <br>
